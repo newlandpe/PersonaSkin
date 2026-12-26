@@ -34,21 +34,19 @@ use WeakMap;
 final class PersonaSkinAdapter extends LegacySkinAdapter {
 
     /** @var WeakMap<Skin, SkinData> */
-    private WeakMap $personaSkinData;
+    private WeakMap $skinDataBySkin;
 
     public function __construct() {
-        $this->personaSkinData = new WeakMap();
+        $this->skinDataBySkin = new WeakMap();
     }
 
     public function fromSkinData(SkinData $data): Skin {
         $skin = parent::fromSkinData($data);
-        if ($data->isPersona()) {
-            $this->personaSkinData[$skin] = $data;
-        }
+        $this->skinDataBySkin[$skin] = $data;
         return $skin;
     }
 
     public function toSkinData(Skin $skin): SkinData {
-        return $this->personaSkinData[$skin] ?? parent::toSkinData($skin);
+        return $this->skinDataBySkin[$skin] ?? parent::toSkinData($skin);
     }
 }
