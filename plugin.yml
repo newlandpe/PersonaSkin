@@ -1,0 +1,8 @@
+name: PersonaSkin
+version: 1.0.0
+main: Newlandpe\PersonaSkin\Main
+api: 5.0.0
+load: STARTUP
+author: ChernegaSergiy
+description: "Preserves Bedrock Persona skins in PocketMine-MP instead of replacing them with solid-color placeholders."
+website: https://github.com/newlandpe/PersonaSkin
