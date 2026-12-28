@@ -13,6 +13,8 @@ A lightweight PocketMine-MP 5 plugin that preserves Bedrock Persona skins instea
 
 ## Installation
 
+Install PersonaSkin on your PocketMine-MP server by following these steps:
+
 1. Download the latest `PersonaSkin.phar` from the [Build](https://github.com/newlandpe/PersonaSkin/actions/workflows/build.yml) workflow artifacts or [Releases](https://github.com/newlandpe/PersonaSkin/releases).
 2. Place `PersonaSkin.phar` into the `plugins/` folder of your PocketMine-MP server.
 3. Restart your server.
