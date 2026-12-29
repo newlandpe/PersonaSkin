@@ -1,3 +1,5 @@
+<img src=".github/logo.png" align="right" width="128" alt="PersonaSkin logo">
+
 # PersonaSkin
 
 [![Build](https://github.com/newlandpe/PersonaSkin/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/newlandpe/PersonaSkin/actions/workflows/build.yml)
