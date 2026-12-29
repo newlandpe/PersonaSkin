@@ -1,6 +1,4 @@
-# <img src=".github/logo.png" align="right" width="128" alt="PersonaSkin logo">PersonaSkin
-
-[![Build](https://github.com/newlandpe/PersonaSkin/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/newlandpe/PersonaSkin/actions/workflows/build.yml)
+# <img src=".github/logo.png" align="right" width="128" alt="PersonaSkin logo">PersonaSkin [![Build](https://github.com/newlandpe/PersonaSkin/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/newlandpe/PersonaSkin/actions/workflows/build.yml)
 
 A lightweight PocketMine-MP 5 plugin that preserves Bedrock Persona skins instead of replacing them with solid-color placeholders.
 
